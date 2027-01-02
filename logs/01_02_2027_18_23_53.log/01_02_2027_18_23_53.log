@@ -1,0 +1,11 @@
+[2027-01-02 18:23:58,235] 28 root - INFO - Entered the data ingestion method or component
+[2027-01-02 18:23:58,242] 31 root - INFO - Read the dataset as dataframe
+[2027-01-02 18:23:58,250] 36 root - INFO - Train test split initiated
+[2027-01-02 18:23:58,260] 42 root - INFO - Ingestion of the data is completed
+[2027-01-02 18:23:58,290] 64 root - INFO - Read train and test data completed
+[2027-01-02 18:23:58,290] 65 root - INFO - obtaining preprocessing object
+[2027-01-02 18:23:58,290] 45 root - INFO - Categorical columns standard scaling completed
+[2027-01-02 18:23:58,290] 46 root - INFO - Numerical columns standard scalingcompleted
+[2027-01-02 18:23:58,290] 78 root - INFO - Applying preprocessing object on training dataframe and testing dataframe.
+[2027-01-02 18:23:58,419] 90 root - INFO - Saved preprocessing object.
+[2027-01-02 18:23:58,432] 33 root - INFO - splitting training and test input data
